@@ -1,0 +1,99 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px;
+  text-align: center;
+}
+
+.hero-container {
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #333333;
+  transition: color 0.3s ease;
+}
+
+body.dark-mode .hero-title {
+  color: #e0e0e0;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  color: #666666;
+  transition: color 0.3s ease;
+}
+
+body.dark-mode .hero-subtitle {
+  color: #b0b0b0;
+}
+
+.hero-description {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  color: #555555;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  transition: color 0.3s ease;
+}
+
+body.dark-mode .hero-description {
+  color: #c0c0c0;
+}
+
+.hero-resume {
+  margin-top: 2rem;
+}
+
+.resume-button {
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: #333333;
+  color: #ffffff;
+  border: 2px solid #333333;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.resume-button:hover {
+  background-color: transparent;
+  color: #333333;
+}
+
+body.dark-mode .resume-button {
+  background-color: #e0e0e0;
+  color: #1a1a1a;
+  border-color: #e0e0e0;
+}
+
+body.dark-mode .cta-button:hover {
+  background-color: transparent;
+  color: #e0e0e0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+}
